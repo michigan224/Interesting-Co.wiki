@@ -5,7 +5,7 @@ Colin wrote the code for making backend calls to retrieve images and displaying 
 ## David Sanabria
 
 ## Hadianto Leonard
-
+Hadi helped design the Initial mockup UI of the app using figma, Hadi also worked on the AR part of the app, connecting the AR to the PostView and sending the necessary data for the PostView. 
 ## Ibrahim Kosgi
 Ibrahim worked on creating the backend APIs that run on the server hosted on Google Cloud Run for getting friends, getting friend requests, making friend requests and responding to friend requests. He also created the API that allows new users to sign up as well as the authentication check functionality that protected APIs use to assert that a valid logged-in user is accessing the APIs.
 ## Mila Havens
