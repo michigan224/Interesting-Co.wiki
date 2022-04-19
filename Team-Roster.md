@@ -3,7 +3,7 @@ Claire helped design and implement the UI and front end of the app. This include
 ## Colin Yoon
 Colin wrote the code for making backend calls to retrieve images and displaying the retrieved images in AR. He also created the code for reading in the user’s GPS location and displaying images in AR based on proximity to the retrieved GPS location.
 ## David Sanabria
-
+David worked on setting up the backend and setup the hosting through Google Cloud Run. He created the APIs for retrieving and posting pins, adding comments, as well as logging in. He also worked with the front end team to connect the backend. He set up the pin being added and removed to the map, as well as helped on a few views such as the friend and 2D post view.
 ## Hadianto Leonard
 Hadi helped design the Initial mockup UI of the app using figma, Hadi also worked on the AR part of the app, connecting the AR to the PostView and sending the necessary data for the PostView. 
 ## Ibrahim Kosgi
